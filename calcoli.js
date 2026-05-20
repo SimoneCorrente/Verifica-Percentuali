@@ -8,6 +8,6 @@ function calcolaI(prezzo, sconto){
 }
 
 module.exports = {
-	calcolaS,
-	 calcolaI
-}	
+	calcolaS: calcolaS,
+	 calcolaI: calcolaI
+};
